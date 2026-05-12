@@ -1,0 +1,1 @@
+int get_temperature_celsius (int sensor_id);
